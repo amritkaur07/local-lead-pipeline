@@ -1,0 +1,15 @@
+# Install with:  pip install -r requirements.txt
+
+# Used by every phase
+requests==2.32.3          # makes web/API requests
+python-dotenv==1.0.1      # reads your .env file
+
+# Phase 3 – website crawler
+beautifulsoup4==4.12.3    # reads web page HTML
+
+# Phase 4 – email checks (MX records)
+dnspython==2.7.0
+
+# Phase 5 – Google Sheets
+gspread==6.1.4
+google-auth==2.37.0

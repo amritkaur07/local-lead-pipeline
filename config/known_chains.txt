@@ -1,0 +1,20 @@
+# Known multi-location brands. If a clinic's name contains one of these, it's flagged
+# as a chain. One per line, not case-sensitive. Add more as you spot them.
+It's A Secret Med Spa
+Look Lab
+Ideal Image
+LaserAway
+SkinSpirit
+Ever/Body
+Skin Laundry
+Milan Laser
+Sono Bello
+Alchemy 43
+NakedMD
+Mia Aesthetics
+VIO Med Spa
+Elase
+Hiatus Day Spa
+Hi, skin
+Restore Hyper Wellness
+Uptown Medispa

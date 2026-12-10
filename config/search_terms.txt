@@ -1,0 +1,20 @@
+# Each line is searched in every city, e.g. "med spa in Austin, TX".
+# Optional niche tag after "|" (default med_spa). Every clinic gets the niche of the
+# search that first found it. Dental is collected and verified but never gets copy
+# until a dental offer exists.
+# Each search costs 1-3 paid calls (Google returns up to 20 results per call, 60 max).
+# Lines starting with # are ignored.
+med spa
+medical spa
+aesthetic clinic
+medical aesthetics
+Botox
+laser clinic
+aesthetic nurse injector
+skin clinic
+plastic surgeon | plastic_surgery
+cosmetic surgery | plastic_surgery
+dermatologist | dermatology
+cosmetic dermatology | dermatology
+cosmetic dentist | dental
+dentist | dental

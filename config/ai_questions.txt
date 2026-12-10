@@ -1,0 +1,4 @@
+# Questions asked to Gemini for each city ([city] becomes e.g. "Austin, TX"), each twice.
+What is the best med spa in [city]?
+Where should I get Botox in [city]?
+What is the top-rated aesthetic clinic in [city] for lip filler?

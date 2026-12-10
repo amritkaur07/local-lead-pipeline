@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+secrets/*
+!secrets/.gitkeep
+*.json.key
+
+# Outputs, caches and logs (contain business data / API responses)
+data/*
+!data/.gitkeep
+cache/*
+!cache/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

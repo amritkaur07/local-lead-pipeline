@@ -1,0 +1,11 @@
+tool,kind,monthly_free,how_to_use,env_keys,notes
+prospeo,finder,75,api,PROSPEO_API_KEY,"Enrich Person endpoint. Free-plan API access disputed: if the key is refused, use the web app by hand."
+hunter,finder,50,api,HUNTER_API_KEY,"Free plan includes API. No credit charged when nothing is found."
+tomba,finder,25,api,TOMBA_API_KEY;TOMBA_API_SECRET,"Free plan API is slow (a few requests a day)."
+lusha,finder,40,api,LUSHA_API_KEY,"Two steps (search, then reveal email only). Free-plan API rate-limited; may need the web app."
+apollo,finder,75,manual,,"No API on the free plan. Use the web app by hand (name + company lookups only, no LinkedIn extension)."
+snov,finder,50,manual,,"No API on the free trial. Use the web app by hand."
+skrapp,finder,50,manual,,"API unclear on free plan. Use the web app by hand (no LinkedIn extension)."
+getprospect,finder,50,manual,,"API docs could not be confirmed. Use the web app by hand."
+reoon,verifier,600,api,REOON_API_KEY,"20 free per day + one-time instant credits. Main verifier."
+zerobounce,verifier,100,api,ZEROBOUNCE_API_KEY,"Backup verifier, only used when Reoon credits run out."

@@ -1,0 +1,42 @@
+column,group,what it holds,allowed values / example,filled in
+place_id,Business,Google's unique ID for the clinic (main duplicate check),ChIJ... (blank for hand-collected rows until Phase 2 matches them),Phase 2
+business_name,Business,Clinic name,Example Clinic,Phase 2
+address,Business,Full street address from Google,"123 Main St, Austin, TX 78701",Phase 2
+city,Business,City,Austin,Phase 2
+state,Business,2-letter state,TX,Phase 2
+website,Business,Website address,https://exampleclinic.com,Phase 2
+domain,Business,Website domain without www (second duplicate check; also used to build email guesses),exampleclinic.com,Phase 2
+instagram_url,Business,Instagram profile link,https://www.instagram.com/exampleclinic/,Phase 3
+ownership_type,Business,"Chain, multi-location or independent (so you can prioritise independent owners)",independent / multi_location (2-3 sites) / chain (4+ or known brand) / blank = not known yet,Phase 2-3
+chain_evidence,Business,Why we think it is a chain,Same website on 5+ Google listings; site has a Locations page,Phase 2-3
+med_spa_check,Business,"Does the website mention medical treatments (Botox, filler, injector...)? Separates med spas from day spas",yes / unclear / no_medical_words_found,Phase 3
+niche,Business,"Which search found it: med_spa / plastic_surgery / dermatology / dental (dental gets no copy until a dental offer exists)",med_spa,Phase 2
+contact_first_name,Contact,Main decision-maker's first name,Jane,Phase 3
+contact_last_name,Contact,Main decision-maker's last name,Smith,Phase 3
+contact_title,Contact,Their title exactly as shown on the website,Founder & Injector,Phase 3
+contact_role,Contact,Standardised seniority (highest one wins as main contact),owner_founder > ceo > medical_director > manager > other,Phase 3
+contact_credentials,Contact,Licence / qualification,RN / ARNP / NP / PA / MD / DO / Esthetician,Phase 3
+contact_source_url,Contact,Page where the name was found (so you can double-check),https://exampleclinic.com/about,Phase 3
+other_staff,Contact,Other people found (kept for reference; not emailed),"Anita Falkenberg, RN, BSN (Aesthetic Nurse Injector)",Phase 3
+email,Email,Personal email of the main contact ONLY. Generic addresses (info@ etc.) are never stored,jane@exampleclinic.com,Phase 3-4
+email_source,Email,Where the email came from,website / pattern_guess / finder_tool,Phase 3-4
+email_status,Email,Result of verification,not_found / not_checked / valid / catch_all / risky / invalid / unknown,Phase 4
+email_checked_on,Email,Date the email was verified,2026-11-20,Phase 4
+email_verified_by,Email,Which tool verified the email (so bounces can be traced to a tool),reoon / myemailverifier / mailsfinder (manual) …,Phase 4
+send_list,Email,"Which sending list: verified = checked valid (ready_to_send YES); catch_all = best guess on a domain that accepts any address (ready_to_send stays NO; send from ONE domain in small batches, pause above 2% bounces)",verified / catch_all,Phase 4
+ready_to_send,Email,YES only if: personal email + email_status is valid. Everything else is NO,YES / NO,Phase 4
+ai_visibility,AI,What Gemini said when asked for med spas in the clinic's city (2 asks × 3 questions),Gemini: named in 0 of 6 answers (Nov 17),Phase 6
+ai_competitors,AI,Clinics Gemini named in that city (most-named first; never the clinic itself),SkinSpirit; Ever/Body,Phase 6
+personal_details,AI,1-2 true details about the clinic used in the email + where they came from,Founded 2004 (website About page),Phase 6
+first_line,AI,Personalised opening line for the cold email,(written in Phase 6),Phase 6
+email_subject,AI,Short subject line,gemini + austin med spa,Phase 6
+email_body,AI,Email under 120 words (footer placeholders for the sender tool),,Phase 6
+followup_1,AI,Day 3: nudge + one more clinic detail,,Phase 6
+followup_2,AI,Day 7: competitors Gemini named instead,,Phase 6
+followup_3,AI,Day 12: polite break-up,,Phase 6
+copy_written_on,AI,Date the copy was written,2026-11-17,Phase 6
+copy_status,AI,Blank = written; or why copy is held (e.g. Gemini already names them everywhere),held: Gemini already names them in every answer,Phase 6
+source,Admin,How the row got here,google_places / hand_collected,Phase 2
+date_added,Admin,Date the row was added,2026-11-16,Phase 2
+crawl_status,Admin,Result of visiting the website,ok / unreachable / blocked_by_robots / blocked_by_site,Phase 3
+owner_notes,Admin,YOUR notes. Scripts never write in this column,anything,You

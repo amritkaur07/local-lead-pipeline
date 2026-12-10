@@ -1,0 +1,25 @@
+# If a clinic's "website" on Google is really one of these shared platforms,
+# it is NOT treated as the clinic's own domain (no duplicate check, no email guesses).
+facebook.com
+instagram.com
+linktr.ee
+linkin.bio
+yelp.com
+google.com
+business.site
+g.page
+vagaro.com
+booksy.com
+glossgenius.com
+square.site
+squareup.com
+mindbodyonline.com
+mindbody.io
+boulevard.io
+joinblvd.com
+schedulicity.com
+styleseat.com
+fresha.com
+zenoti.com
+wixsite.com
+godaddysites.com
